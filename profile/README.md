@@ -1,7 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./borodar-cor-negativo.svg">
-    <img src="./borodar-cor.svg" alt="Bo'Rodar" width="420">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bo-Rodar/.github/main/profile/borodar-horizontal-cor-negativo.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bo-Rodar/.github/main/profile/borodar-horizontal-cor.png">
+    <img src="https://raw.githubusercontent.com/Bo-Rodar/.github/main/profile/borodar-horizontal-cor.png" alt="Bo'Rodar" width="420">
   </picture>
 </p>
 
@@ -10,6 +11,7 @@
 <p align="center">
   <a href="https://www.borodar.com.br/sobre/">Site</a> ·
   <a href="https://www.instagram.com/borodar.app">Instagram</a> ·
+  <a href="https://www.facebook.com/borodarapp">Facebook</a> ·
   <a href="https://www.tiktok.com/@borodar.app">TikTok</a> ·
   <a href="https://www.youtube.com/@borodar.oficial">YouTube</a> ·
   <a href="https://www.linkedin.com/company/borodarapp">LinkedIn</a> ·
